@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    body{
+        background-color: rgb(3, 32, 59);
+        
+    }
+    nav{color: antiquewhite;
+    display: flex;
+    column-gap: 150px;
+    padding-top: 35px;
+    padding-left: 600px;
+    font-size: medium;
+    font-weight: bold;
+}
+.head1{
+    background-color: antiquewhite;
+    border: 2px solid antiquewhite;
+    height: 90px;
+    border-radius:10px;
+    padding-left:20px;
+    font-size:20px;
+    font-family:'Times New Roman', Times, serif;
+    box-shadow: 4px 4px 12px black;
+    display: flex;
+}
+.c1{
+    color: rgb(3, 32, 59);
+    padding-top: 30px;
+    height:     150px;
+    background-color: antiquewhite;
+    margin-top :30px;
+    border-radius: 10px;
+    font-size: larger;
+    padding-left: 30px;
+}
+.head1 a{
+    text-decoration: none;
+    color:rgb(3, 32, 59) ;
+}
+.sec{
+    text-align: center;
+
+    border-radius: 10px;
+    height: 250px;
+}
+.cards{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+    gap:10px;
+    margin: 0 auto;
+}
+.card{
+    background-color: antiquewhite;
+    padding: 25px;
+    text-align: left;
+    border-radius: 15px;
+    box-shadow: 2px 15px 25px white(0,0,0,0.3);
+    transition: 0.3 ease;
+}
+.card:hover{
+    transform: translateY(-8px);
+}
+h2 {
+    color: whitesmoke;
+    text-align: center;
+}
+.cb1{
+    padding: 20px;
+}
+.ts span{
+    display: inline-block;
+    background-color:rgb(3, 32, 59);
+    border-radius: 10px;
+    color: whitesmoke;
+    height: auto;
+    width: 100px;
+    text-align: center;
+    padding: 5px;
+}
+h2{
+    font-size: 30px;
+}
+    </style>
+</head>
+<body> <div class="head1">
+    <a href="index.html"><h1>PORTFOLIO</h1></a>
+    <nav>
+        <a href="CONTACT.html">CONTACT</a>
+        <a href="myskills.html">MY SKILLS</a>
+        <a href="mywork.html">MY WORK</a>
+    </div>
+    </nav>
+    <!-- <div class="c1" >
+    designed a E-flower store<br>
+    built E-store using reactjs<br>
+    built a website<br>
+    </div> -->
+    <section class="sec2">
+    <h2>My Work</h2>
+    <div class="cards">
+        <div class="card">
+            <img src="https://colorlib.com/wp/wp-content/uploads/sites/2/fiorello-flower-website-template.jpg" alt="" height="320px" width="100%">
+        <div class="cb1">
+            <h3>Designed a web</h3>
+        <p>Designed web by using Figma</p>
+        <div class="ts">
+            <span>Figma</span>
+        </div>
+        </div>
+    </div>
+    <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoK_ukoDgK7AdT79X68ZZ2ipUaiLpfFyKcmzaGB56CIQ&s=10" alt="" height="320px" width="100%">
+        <div class="cb1">
+        <h3>Built a clone</h3>
+        <p>Built an clone using React js and HTML</p>
+        <div class="ts">
+            <span>reactjs</span>
+            <span>nodejs</span>
+            <span>HTML</span>
+        </div>
+    </div>
+    </div>
+    <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcS0jnf9oeBG7mxGDYBk2USpKbpdyjjaPz1BLHrn7zfA&s=10" alt="" width="100%" height="320px">
+        <div class="cb1">
+        <h3>Designed web</h3>
+        <p>Designed an full fleged website for a cafe</p>
+         <div class="ts">
+            <span>Figma</span>
+        </div>
+    </div></div>
+</section>
+</body>
+</html>
